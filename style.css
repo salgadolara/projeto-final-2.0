@@ -1,0 +1,189 @@
+/* serve para importar fontes especificas */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* fundo agora com um tom azul marinho bem escuro para aparecer um app de musicas */
+
+body {
+    
+    justify-content: center;
+    min-height: 100vh;
+    /* vh viewport heigth */
+    background-color: #dfdfdff6;
+}
+/*header*/
+.header{
+    text-align: center;
+    padding: 40px 20px 20px;
+
+}
+.banner h1 {
+font-size: 2.5rem;
+margin-bottom: 10px;
+letter-spacing: 1px;
+}
+
+.banner p {
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+/*navbar*/
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    gap:  20px;
+    list-style: none;
+    margin-top: 10px;
+    flex-wrap: wrap;
+    padding: 0;
+}
+.navbar a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #081872;
+
+}
+/*parte principal-main*/
+.main {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 70px;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.container .card{
+position: relative;
+width: 450px;
+height: 450px;
+/* sombras ajustadas para o brilho sutil azulado */
+box-shadow: inset 7px 7px 7px #3bba4a, inset -5px -5px 15px #3cbeee;
+border-radius: 15px;
+margin: 30px;
+}
+
+.container .card .box{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    background: #65b3f888;
+    border-radius: 15px;
+    border: 1px solid #2d89a7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+
+/* Gradiente musica neon no hover (roxinho pra cianinho de três cabeças amarelas) */
+.container .card:hover .box{
+    transform: translateY(50px);
+    background: linear-gradient(60deg, #88cb90, #8dfead);
+    box-shadow: 0 15px 35px rgba (142, 45, 226, 0.4);
+}
+
+.container .card .box .content {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Estilização do ícone musical */
+.container .card .box .content .icon {
+    font-size: 4em;
+    color: #074704; /* Cor inicial roxa */
+    margin-bottom: 10px;
+    transition: 0.5s;
+}
+
+/* No hover, o ícone fica branco para destacar no gradiente */
+.container .card:hover .box .content .icon {
+    color: #000000;
+    transform: scale(1.1);
+}
+
+.container .card .box .content h2 {
+    position: absolute;
+    top: -10px;
+    right: 30px;
+    font-size: 8em;
+    color: rgb(0, 0, 0);
+    pointer-events: none;
+}
+
+.container .card .box .content h3 {
+    font-size: 1.8em;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.container .card .box .content p {
+    font-size: 0.9em;
+    font-weight: 300;
+    color: #000000;
+    line-height: 1.6;
+    transition: 0.5s;
+}
+
+.container .card:hover .box .content p {
+    color: #eee;
+}
+
+/* Botão de play estilizado */
+.container .card .box .content a {
+    position: relative;
+    display: inline-block;
+    padding: 10px 25px;
+    background: #fff; /* Botão branco para contraste */
+    margin-top: 20px;
+    border-radius: 30px;
+    color: #62a96d;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.container .card:hover .box .content a {
+    background: #ece5e5; /* Muda para ciano no hover */
+    color: #a2b8e4;
+    box-shadow: 0 5px 15px rgba(0, 65, 162, 0.525);
+}
+img{
+    height: 160px;
+    width: 160px;
+    border-radius: 10%;
+    right: 30px;
+}
+img:hover {
+  box-shadow: 0 0 10px 6px rgb(8, 86, 1);
+}
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    opacity: 0.7;
+    font-size: 0.9rem;
+}
+
+    
